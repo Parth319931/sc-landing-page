@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+pyvenv.cfg
+
+# Python build artifacts and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE settings (if any appear later)
+.vscode/
